@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Civic Complaint Reporter",
+  "description": "A simulation of a municipal complaint application for reporting civic issues like potholes, garbage, or streetlight outages. It uses AI to prioritize and suggest actions for submitted reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
